@@ -1,6 +1,7 @@
 'use client'
 import { Button } from "@/components/ui/button"
 import { Shield, Phone, Menu, X } from "lucide-react"
+import Image from "next/image"
 import { useState } from "react"
 
 export function Header() {
@@ -11,8 +12,8 @@ export function Header() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         {/* Logo */}
         <div className="flex items-center space-x-2">
-          <Shield className="h-8 w-8 text-accent" />
-          <span className="text-xl font-bold text-foreground">NobleCert</span>
+          <Image src='/logo.jpeg' alt="Logo" width={60}
+            height={60} className="rounded-lg"  />
         </div>
 
         {/* Desktop Nav */}
